@@ -1,0 +1,96 @@
+<html>
+    <head>
+        <title>Habitats</title>
+        <style>
+            .top-nav{
+                background-color: rgb(0, 255, 255);
+                color: rgb(0, 0, 0);
+                padding: 5px;
+                font-size: 20px;
+                font-family: cursive;
+                text-align: center;
+            }
+            .top-nav a:hover{
+                background-color: red;
+            }
+            ul li {
+                display: flexbox;
+            }
+            h1 {
+                background-color: hotpink;
+            }
+            h2 {
+                background-color: rgb(128, 245, 128);
+            }
+            h3 {
+                background-color: lightcoral;
+            }
+            footer {
+                background-color: cyan;
+                font-size: 15px;
+                font-weight: 500;
+            }
+            span {
+                color: red;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Habitats</h1>
+        <img src="https://w7.pngwing.com/pngs/540/48/png-transparent-green-tree-illustration-natural-resource-conservation-nature-natural-environment-nature-essay-grass-natural-science-thumbnail.png">
+        <div class="top-nav">
+            <a class="active" href="https://www.vedantu.com/biology/terrestrial-habitat">Terrestrial habitat</a>
+            <a href="https://en.wikipedia.org/wiki/Aquatic_ecosystem">Aquatic habitat</a>
+            <a href="https://www.etutorworld.com/science/aerial-habitat.html">Aerial habitat</a>
+        </div>
+        <h2>Terrestrial habitat</h2>
+        <h3>Forests</h3>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJTGFsgx0V4V4_RTw0WntOOwjDSX8RFU8RsA&s">
+        <button onclick="forest()">Compress...</button>
+        <p id="forest-info">They are of 3 types - tropical, temperate and boreal.<br/>
+            <b>Tropical forests</b> - Tropical forests are forested ecoregions characterized by high rainfall and warm temperatures, typically found between the tropics of Cancer and Capricorn. They are known for their exceptional biodiversity, high productivity, and vital role in regulating global climate. These forests are often categorized into rainforests, with consistent rainfall.<br/>
+            <b>Temperate forests</b> - Temperate forests are a type of forest found in mid-latitude regions, characterized by distinct seasons and a moderate climate with warm summers and cool winters. They are dominated by deciduous trees, which shed their leaves in the fall and regrow them in the spring.<br/>
+            <b>Boreal forests</b> - Boreal forests, also known as taiga, are vast coniferous forests found in the northern regions of the world, characterized by cold, dry winters and short, moist summers. They are a major biome, representing a significant portion of the Earth's forest area and carbon storage. <br/></p>
+        <h3>Deserts</h3>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPoV7CMNz1J23Oua9EJhJYGsTm-BvwKDnhHQ&s">
+        <br/>
+        <button onclick="desert()">Read more...</button>
+        <p id="desert-info"></p>
+        <h2>Aquatic habitat</h2>
+        <img src="https://covenantwildlife.com/wp-content/uploads/2022/07/Aquatic-Habitats-of-the-World-Hero-image.jpg" width="300">
+        <br/>
+        <button onclick="water()">Compress...</button>
+        <p id="water-info"><b>Marine</b> - A marine habitat is a saltwater environment that supports marine life. These habitats include oceans, seas, and coral reefs, and are characterized by their vastness, high salinity, and diverse ecosystems.<br/>
+        <b>Freshwater</b> - A freshwater habitat is a body of water with low salt content, supporting diverse plant and animal life. These habitats, including rivers, lakes, and wetlands, are crucial for global biodiversity and maintaining the planet's ecological balance. <br/>
+        <b>Coastal</b> - Coastal habitats are the dynamic zones where land meets the sea, encompassing a variety of ecosystems like beaches, estuaries, and mangrove forests. <br/></p>
+        <h3>Aerial</h3>
+        <img src="https://png.pngtree.com/thumb_back/fh260/background/20250729/pngtree-aerial-view-of-a-winding-river-forming-the-number-eight-in-image_17674262.webp">
+        <br/>
+        <button onclick="air()">Read more...</button>
+        <p id="air-info"></p>
+        <script>
+            function forest(){
+                document.getElementById("forest-info").innerHTML=
+                "Forests are areas dominated by trees, covering about 31% of the Earth's land surface."
+            }
+            function desert(){
+                document.getElementById("desert-info").innerHTML=
+                "A desert is a dry, barren region with little or no vegetation due to low precipitation. Deserts are found on every continent and cover about one-fifth of the Earth's land area. While often associated with hot, sandy landscapes, deserts can also be cold and rocky. Sahara desert, is the world's largest hot desert. The world's largest desert, Antarctica is a cold desert."
+            }
+            function water(){
+                document.getElementById("water-info").innerHTML=
+                "An aquatic habitat refers to any environment where water is the primary component, supporting a diverse array of life. These habitats can be either freshwater or saltwater and include a wide range of ecosystems like oceans, rivers, lakes, and wetlands. They are of three main types - marine, freshwater and coastal."
+            }
+            function air(){
+                document.getElementById("air-info").innerHTML=
+                "An aerial habitat refers to the region of the atmosphere where organisms live and/or spend a significant portion of their lives, primarily flying. Birds, bats, etc. are part of this habitat. They have specialized wings for flight, light skeletons, and strong muscles for maneuvering and feeding."
+            }
+        </script>
+        <footer>
+            <span>Contact</span> for more information :<br/>
+            Call : 1234567890<br/>
+            E-mail : habitatinfo@gmail.com<br/>
+            Address : <address>Anywhere city, anywhere street, anywhere in the whole world.</address>
+        </footer>
+    </body>
+</html>
